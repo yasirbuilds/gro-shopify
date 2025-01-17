@@ -11,35 +11,35 @@ const reviews = [
   {
     description:
       "Working with the Gro Shopify team has been a game-changer for our business. They helped us increase our conversion rate by 2.5x through a complete redesign and optimization of our platform. Their attention to detail and ability to adapt to our needs has been second to none. The final result is a user-friendly, fast, and efficient system that exceeded our expectations.",
-    clientImage: "/Images/r1.jpg",
+    clientImage: "/Images/Profile.png",
     clientName: "James Thompson",
     clientRole: "Founder",
   },
   {
     description:
       "Gro Shopify completely revamped our website, reducing load time from 6 seconds to just 1.5 seconds. This speed improvement has resulted in better user retention and engagement, which ultimately helped boost our sales. The team’s commitment to quality and performance was evident throughout the project, and the results speak for themselves.",
-    clientImage: "/Images/r2.jpg",
+    clientImage: "/Images/Profile.png",
     clientName: "Rachel Williams",
     clientRole: "Marketing Director",
   },
   {
     description:
       "Gro Shopify’s work was nothing short of exceptional. Their deep expertise in web development and seamless project management led to a complete digital transformation. With their help, we integrated advanced features, and the overall usability of our website has drastically improved. Their team provided continuous support and strategic advice, enabling us to scale faster.",
-    clientImage: "/Images/r3.jpg",
+    clientImage: "/Images/Profile.png",
     clientName: "Alex Carter",
     clientRole: "CTO",
   },
   {
     description:
       "The team at Gro Shopify delivered exactly what we needed. They quickly transformed our initial idea into a fully functional, high-performing website. Thanks to their expertise, we can now offer a seamless customer experience, and our platform’s scalability has improved significantly. They were efficient, professional, and highly responsive throughout.",
-    clientImage: "/Images/r4.jpg",
+    clientImage: "/Images/Profile.png",
     clientName: "Linda Zhang",
     clientRole: "Co-Founder",
   },
   {
     description:
       "We’ve worked with Gro Shopify on multiple projects, and their expertise continues to impress us. They’ve played a crucial role in optimizing our digital presence, which has had a direct impact on our revenue. From initial concept to final launch, Gro Shopify's team delivered exceptional quality, making them an indispensable partner in our growth journey.",
-    clientImage: "/Images/r5.jpg",
+    clientImage: "/Images/Profile.png",
     clientName: "Marcus Wright",
     clientRole: "CEO",
   },

@@ -79,7 +79,7 @@ export default function SkewCard({
     <div
       ref={containerRef}
       className={cn(
-        "flex md:w-[350px] transform-gpu flex-col gap-4 rounded-3xl border border-border bg-black/30 p-7 text-zinc-200 shadow-lg transition-transform ease-linear will-change-transform md:h-56 h-60",
+        "flex md:w-[360px] transform-gpu flex-col gap-4 rounded-3xl border border-border bg-black/30 p-7 text-zinc-200 shadow-lg transition-transform ease-linear will-change-transform md:h-56 h-60",
         className
       )}
       style={{

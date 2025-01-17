@@ -5,6 +5,7 @@ import PricingSection from "./components/sections/PricingSection";
 import FAQsSection from "./components/sections/FAQsSection";
 import CTASection from "./components/sections/CTASection";
 import Footer from "./components/layout/Footer";
+import BookButton from "./components/BookButton";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <FAQsSection />
       <CTASection />
       <Footer />
+      <BookButton />
     </div>
   );
 }
