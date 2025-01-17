@@ -8,7 +8,7 @@ import Footer from "./components/layout/Footer";
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen bg-[url('/Images/bg-dark.jpg')] bg-cover bg-center bg-no-repeat">
+    <div className="relative min-h-screen bg-[url('/Images/bg-dark.jpg')] bg-cover bg-center bg-no-repeat ">
       <HeroSection />
       <WhyUsSection />
       <TestimonialSection />
