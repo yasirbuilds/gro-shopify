@@ -65,7 +65,7 @@ export const TestimonialSection = ({
       id="testimonials"
     >
       <div className="w-full h-full px-2">
-        <h2 className="md:text-4xl text-3xl font-semibold text-center">
+        <h2 className="md:text-5xl text-3xl font-semibold text-center">
           What Our Customers Say
         </h2>
         <div>

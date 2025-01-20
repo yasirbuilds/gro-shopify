@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
-import { DM_Sans } from "next/font/google";
+import { Kanit } from "next/font/google";
 import "./globals.css";
 import Header from "./components/layout/Header";
 import { AOSInit } from "./components/animations/aos";
 import { ScrollProvider } from "./context/ScrollContext";
+import Footer from "./components/layout/Footer";
+import BookButton from "./components/BookButton";
 
-const dmSans = DM_Sans({
+const kanit = Kanit({
   subsets: ["latin"],
   weight: ["400", "700"],
 });
@@ -23,11 +25,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={dmSans.className}>
+      <body className={kanit.className}>
         <ScrollProvider>
           <AOSInit />
           <Header />
           {children}
+          <Footer />
+          <BookButton />
         </ScrollProvider>
       </body>
     </html>

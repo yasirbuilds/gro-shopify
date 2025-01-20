@@ -43,10 +43,10 @@ const FAQsSection = () => {
   };
 
   return (
-    <section className="md:pt-16 pb-60 bg-white" id="faq">
+    <section className="md:pt-16 pb-96 bg-white" id="faq">
       <MaxWidthWrapper className="relative z-10 md:w-[70%] mx-auto">
         <h2 className="md:text-5xl text-3xl font-bold text-center text-black">
-         <span className="text-2xl border-l-2 border-gray-600 pl-2">Got Questions?</span>  <br />
+         <span className="text-base border-l-2 border-gray-600 pl-2 bg-gradient-to-r from-[#8a569f] via-[#59569f] to-[#59569f] text-transparent bg-clip-text">Got Questions?</span>  <br />
          We’ve Got Answers
         </h2>
         <Accordion.Root

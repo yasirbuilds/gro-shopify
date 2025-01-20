@@ -7,10 +7,15 @@ const HeroSection = () => {
     <section>
       <MaxWidthWrapper>
         <div
-          className="flex flex-col min-h-screen justify-center items-center" data-aos="zoom-in"
+          className="flex flex-col min-h-screen justify-center items-center"
+          data-aos="zoom-in"
         >
-          <h1 className="md:text-6xl text-3xl md:w-7/12 mx-auto text-center uppercase leading-[1.2] font-bold">
-            Ready to Grow Your Shopify Store?
+          <h1 className="md:text-6xl text-3xl md:w-7/12 mx-auto text-center uppercase font-bold md:!leading-[70px]">
+            Ready to Grow Your{" "}
+            <span className="bg-gradient-to-r from-[#8a569f] via-[#59569f] to-[#59569f] text-transparent bg-clip-text">
+              {" "}
+              Shopify Store?
+            </span>
           </h1>
           <p className="text-zinc-300 md:w-8/12 mx-auto text-center mt-7 font-medium md:text-lg">
             Double Your Conversions with Gro Shopify Hydrogen. Unlock Shopify

@@ -7,12 +7,12 @@ interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({ labelSize = "3xl" }) => {
   return (
-    <Link href="/" className="flex items-center">
-      <div className="md:w-[50px] w-[45px]">
+    <Link href="/" className="flex items-center cursor-pointer">
+      <div className="md:w-[40px] w-[40px]">
         <Image
-          width={50}
-          height={50}
-          src="/Images/shopify.png"
+          width={30}
+          height={30}
+          src="/Images/shopify.svg"
           alt="Gro Shopify"
         />
       </div>

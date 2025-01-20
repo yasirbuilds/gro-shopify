@@ -107,7 +107,7 @@ const ShinyPricingCard = ({ item, index }: { item: any; index: any }) => {
 
 const PricingSection = () => {
   return (
-    <div className="relative text-white px-4 md:px-20 py-28" id="pricing">
+    <div className="relative text-white px-4 md:px-20 py-28 bg-[url('/Images/blur-bg.png')] bg-cover bg-bottom" id="pricing">
       <div className="relative z-10">
         <div className="flex flex-col items-start max-w-xl mx-auto px-4">
           <p className="uppercase text-purple-500 text-sm font-medium">

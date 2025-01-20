@@ -5,12 +5,12 @@ const WhyUsSection = () => {
   return (
     <section id="why-us" className="pt-16 pb-10 overflow-hidden">
       <MaxWidthWrapper>
-        <h2 className="md:text-[40px] text-3xl font-semibold text-center">
+        <h2 className="md:text-5xl text-3xl font-semibold text-center">
           Why Choose Gro?
         </h2>
         <div className="my-20 flex flex-col md:flex-row justify-between items-center">
           <div className="md:w-1/2" data-aos="fade-right">
-            <h3 className="text-2xl font-semibold">
+            <h3 className="text-3xl font-semibold">
               Why Standard Shopify Templates May Be Holding You Back
             </h3>
             <p className="text-gray-300 my-5">
@@ -26,38 +26,41 @@ const WhyUsSection = () => {
               merchants.
             </p>
           </div>
-          <div className="md:w-1/2 flex justify-center mt-12 md:mt-0" data-aos="fade-left">
-          <div className="w-[350px] md:w-[500px]">
+          <div
+            className="md:w-1/2 flex justify-center mt-12 md:mt-0"
+            data-aos="fade-left"
+          >
             <Image
-              src="/Images/Stress.jpg"
-              alt=""
-              width={500}
-              height={400}
-              className="rounded-xl"
+              src="/Images/shopify_grow.png"
+              alt="grow shopify"
+              width={550}
+              height={550}
             />
-            </div>
           </div>
         </div>
-        <div className="flex flex-col-reverse md:flex-row justify-between items-center" data-aos="fade-left">
-          <div className="md:w-1/2 flex justify-center mt-12 md:mt-0" data-aos="fade-right">
-          <div className="w-[350px] md:w-[500px]">
-            <Image
-              src="/Images/Success.jpg"
-              alt=""
-              width={260}
-              height={400}
-              className="rounded-xl w-full"
-            />
-            </div>
+        <div
+          className="flex flex-col-reverse md:flex-row justify-between items-center"
+          data-aos="fade-left"
+        >
+          <div
+            className="md:w-1/2 flex justify-center mt-12 md:mt-0"
+            data-aos="fade-right"
+          >
+              <Image
+                src="/Images/Introducing-Gro-Hydrogen-Made-Simple.png"
+                alt="Introducing-Gro-Hydrogen-Made-Simple"
+                width={550}
+                height={550}
+              />
           </div>
           <div className="md:w-1/2" data-aos="fade-left">
-            <h3 className="text-2xl font-semibold">
+            <h3 className="text-3xl font-semibold">
               Introducing Gro Hydrogen Made Simple
             </h3>
             <p className="text-gray-300 my-5">
-              Gro transforms Shopify&apos;s Hydrogen framework into an accessible
-              solution. We eliminate technical barriers, offering faster
-              storefronts without coding or upfront costs.
+              Gro transforms Shopify&apos;s Hydrogen framework into an
+              accessible solution. We eliminate technical barriers, offering
+              faster storefronts without coding or upfront costs.
             </p>
             <p className="text-gray-300">
               Our solution provides optimized performance, lifetime warranty,

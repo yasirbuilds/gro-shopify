@@ -19,10 +19,10 @@ const options: ISourceOptions = {
       value: ["#7c3aed", "#bae6fd", "#a78bfa", "#93c5fd", "#0284c7", "#fafafa", "#38bdf8"],
     },
     shape: {
-      type: "star",
+      type: "square",
     },
     opacity: {
-      value: 0.8,
+      value: 0.5,
     },
     size: {
       value: { min: 1, max: 3 },
