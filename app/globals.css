@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --start-rgb: 89, 86, 159;
+  --end-rgb: 138, 86, 233;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bg-bigo {
+  background: linear-gradient(
+    to left,
+    rgb(var(--start-rgb)),
+    rgb(var(--end-rgb))
+  );
+}
+
+/* For Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 12px;
+}
+.no-scrollbar *::-webkit-scrollbar {
+  display: none;
+}
+*::-webkit-scrollbar-track {
+  background: #00000000;
+}
+
+*::-webkit-scrollbar-thumb {
+  /* background-color: #4daada; */
+  background: linear-gradient(to bottom, rgb(89, 86, 159), rgb(138, 86, 233));
+  border-radius: 10px;
+  border: 3px solid #00000000;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  /* background: #4daada; */
+  background: linear-gradient(to bottom, rgb(89, 86, 159), rgb(138, 86, 233));
+}
+
+/* Slider arrow */
+.why-choose .swiper-wrapper {
+  padding-bottom: 100px;
+}
+
+.swiper {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  background-image: url(../public/Images/arrowBlack.svg);
+  background-size: contain;
+  border-radius: 50%;
+  border: 1px solid black !important;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: auto;
+  height: 56px !important;
+  width: 56px !important;
+  top: unset !important;
+  bottom: 0 !important;
+  left: unset !important;
+  right: unset !important;
+  transform: translateX(50%) !important;
+}
+
+.swiper-button-prev {
+  margin-right: calc(28px + 1rem); /* Adjust as necessary */
+}
+
+.swiper-button-next {
+  margin-left: calc(28px + 1rem); /* Adjust as necessary */
+}
+
+.swiper-button-prev {
+  rotate: 180deg !important;
+}
+
+.swiper-button-next::after {
+  display: none;
+}
+
+.swiper-button-prev::after {
+  display: none;
+}
+.swiper-button-next {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  z-index: 20 !important;
+}
+.swiper-button-prev {
+  position: absolute;
+  left: 10%;
+  bottom: 0;
+  z-index: 20 !important;
+}
+
+.scrollable-paragraph {
+  max-height: calc(3 * 1.2em);
+  line-height: 1.2em;
+  overflow-y: auto;
+}
