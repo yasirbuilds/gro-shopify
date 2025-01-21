@@ -24,9 +24,8 @@ const CTASection = () => {
             </div>
           </div>
           <div>
-            {/* <Image src="/Image/cta_section.png"/> */}
             <Image
-              src="/Images/cta_section.png"
+              src="/Images/cta_section_girl.png"
               alt="Introducing-Gro-Hydrogen-Made-Simple"
               width={400}
               height={400}

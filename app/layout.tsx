@@ -6,6 +6,7 @@ import { AOSInit } from "./components/animations/aos";
 import { ScrollProvider } from "./context/ScrollContext";
 import Footer from "./components/layout/Footer";
 import BookButton from "./components/BookButton";
+import { Analytics } from "@vercel/analytics/next";
 
 const kanit = Kanit({
   subsets: ["latin"],
@@ -30,6 +31,7 @@ export default function RootLayout({
           <AOSInit />
           <Header />
           {children}
+          <Analytics />
           <Footer />
           <BookButton />
         </ScrollProvider>
