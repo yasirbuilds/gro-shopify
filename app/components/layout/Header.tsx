@@ -4,13 +4,7 @@ import { useEffect, useState } from "react";
 import { Logo } from "../global/Logo";
 import Link from "next/link";
 import { X, Menu as MenuIcon } from "lucide-react";
-
-const Menu = [
-  { name: "Why Choose Us", url: "#why-us" },
-  { name: "Testimonials", url: "#testimonials" },
-  { name: "Pricing", url: "#pricing" },
-  { name: "FAQ", url: "#faq" },
-];
+import { MenuData } from "@/app/data/navigation";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -26,34 +20,37 @@ const Header = () => {
 
   const toggleSidebar = () => {
     setSidebarOpen(!isSidebarOpen);
-  }; 
+  };
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-30 transition-all duration-300 lg:mx-12 py-4 lg:px-5 px-2 flex justify-between items-center ${
+      className={`fixed top-0 left-0 right-0 z-30 transition-all duration-300 py-4 lg:px-5 px-2 flex justify-between items-center max-w-screen-2xl mx-auto ${
         isScrolled
-          ? "bg-black border border-[#ccc] mt-2 rounded-2xl lg:mx-7 mx-4"
-          : "bg-transparent lg:mx-7 mt-5 rounded-2xl"
+          ? "bg-black border border-[#ccc] mt-2 rounded-2xl"
+          : "bg-transparent mt-5 rounded-2xl"
       }`}
     >
       <div>
         <Logo />
       </div>
-      
+
       {/* Desktop Menu */}
       <div className="hidden lg:flex items-center gap-12">
-        {Menu.map((menu, index) => (
+        {MenuData.map((menu, index) => (
           <Link key={index} href={menu.url}>
             <p className="text-white text-lg font-medium">{menu.name}</p>
           </Link>
         ))}
       </div>
-      
+
       {/* Desktop CTA Button */}
       <div className="hidden lg:block">
-        <button className="px-5 py-2.5 rounded-lg bg-bigo hover:scale-105 duration-300 transition transform text-white">
+        <Link
+          href={"#call-to-action"}
+          className="px-5 py-2.5 rounded-lg bg-bigo hover:scale-105 duration-300 transition transform text-white"
+        >
           Get In Touch
-        </button>
+        </Link>
       </div>
 
       {/* Mobile Menu Toggle */}
@@ -75,18 +72,18 @@ const Header = () => {
             <X className="text-3xl text-black" />
           </button>
         </div>
-        
+
         {/* Mobile Sidebar Content */}
         <div className="p-4">
           <div className="space-y-7">
-            {Menu.map((menu, index) => (
+            {MenuData.map((menu, index) => (
               <Link key={index} href={menu.url} onClick={toggleSidebar}>
                 <div className="text-black text-xl font-medium py-2 border-b border-gray-300">
                   {menu.name}
                 </div>
               </Link>
             ))}
-            <button 
+            <button
               className="w-full px-5 py-2.5 rounded-lg bg-bigo hover:scale-105 duration-300 transition transform text-white"
               onClick={toggleSidebar}
             >

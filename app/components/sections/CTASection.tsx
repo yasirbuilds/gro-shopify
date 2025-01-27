@@ -6,7 +6,7 @@ const CTASection = () => {
       <div className="flex flex-col justify-center items-center md:w-full mx-auto">
         <div className="overflow-hidden rounded-xl md:h-96 h-full flex flex-col md:flex-row items-center bg-white w-full shadow-2xl border border-purple-500">
           <div className="md:w-[55%] p-8 space-y-6 z-10">
-            <h2 className="text-4xl text-left md:text-5xl font-semibold bg-gradient-to-r from-[#8a569f] via-[#59569f] to-[#59569f] inline-block text-transparent bg-clip-text">
+            <h2 className="text-4xl text-left md:text-5xl font-semibold bg-gradient-to-r from-[#8a569f] via-[#59569f] to-[#59569f] inline-block text-transparent bg-clip-text !leading-[1.2]">
               Ready to Upgrade Your Shopify Store?
             </h2>
             <p className="text-lg text-black text-left">

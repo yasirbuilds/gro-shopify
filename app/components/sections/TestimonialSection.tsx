@@ -61,7 +61,7 @@ export const TestimonialSection = ({
 }: TestimonialSectionProps) => {
   return (
     <section
-      className="why-choose w-full pb-20 pt-28 text-black bg-white md:pl-20"
+      className="why-choose w-full pb-20 pt-28 text-black bg-gray-100 md:pl-20"
       id="testimonials"
     >
       <div className="w-full h-full px-2">

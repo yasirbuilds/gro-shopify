@@ -79,7 +79,7 @@ export default function SkewCard({
     <div
       ref={containerRef}
       className={cn(
-        "flex md:w-[360px] transform-gpu flex-col gap-4 rounded-3xl border border-border bg-black/30 p-7 text-zinc-200 shadow-lg transition-transform ease-linear will-change-transform md:h-56 h-60",
+        "flex transform-gpu flex-col gap-4 rounded-xl border border-border bg-white p-7 text-black shadow-lg transition-transform ease-linear will-change-transform md:h-56 h-60",
         className
       )}
       style={{
@@ -108,9 +108,9 @@ export default function SkewCard({
     >
       <div className="flex items-center gap-3 border-b border-gray-400 pb-2">
         <Image src={image} alt="" width={23} height={23} />
-        <h2 className="text-xl font-semibold text-white">{title}</h2>
+        <h2 className="text-xl font-semibold text-black">{title}</h2>
       </div>
-      <p className="text-zinc-300">{description}</p>
+      <p className="text-black">{description}</p>
     </div>
   );
 }

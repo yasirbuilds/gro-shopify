@@ -10,17 +10,17 @@ export const Logo: React.FC<LogoProps> = ({ labelSize = "3xl" }) => {
     <Link href="/" className="flex items-center cursor-pointer">
       <div className="md:w-[40px] w-[40px]">
         <Image
-          width={30}
-          height={30}
+          width={40}
+          height={40}
           src="/Images/shopify.svg"
           alt="Gro Shopify"
         />
       </div>
-      <label
+      <span
         className={`font-semibold text-white md:text-${labelSize} text-xl`}
       >
-        Gro Shopify
-      </label>
+        GRO Shopify
+      </span>
     </Link>
   );
 };

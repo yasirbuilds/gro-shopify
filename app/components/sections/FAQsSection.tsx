@@ -45,10 +45,15 @@ const FAQsSection = () => {
   return (
     <section className="md:pt-16 pb-96 bg-white" id="faq">
       <MaxWidthWrapper className="relative z-10 md:w-[70%] mx-auto">
-        <h2 className="md:text-5xl text-3xl font-bold text-center text-black">
-         <span className="text-base border-l-2 border-gray-600 pl-2 bg-gradient-to-r from-[#8a569f] via-[#59569f] to-[#59569f] text-transparent bg-clip-text">Got Questions?</span>  <br />
-         We’ve Got Answers
-        </h2>
+        <div className="flex flex-col items-center justify-center space-y-5 max-w-3xl mx-auto">
+          <p className="uppercase text-purple-500 text-sm md:text-lg font-medium">
+            Got Questions?
+          </p>
+          <h2 className="md:text-4xl text-3xl font-semibold text-center text-black">
+            We’ve Got Answers
+          </h2>
+        </div>
+
         <Accordion.Root
           className="space-y-3 mt-12"
           type="single"
@@ -63,13 +68,17 @@ const FAQsSection = () => {
               className="bg-blak/30 p-4 rounded-xl border-[1px] border-gray-500 overflow-hidden"
             >
               <Accordion.Trigger className="space-x-1 font-semibold flex justify-between items-center w-full group">
-                <span className="text-start text-lg text-black">{item.question}</span>
+                <span className="text-start text-lg text-black">
+                  {item.question}
+                </span>
                 <span className="text-2xl font-medium md:mr-5 transition-transform duration-300 text-black ease-in-out group-data-[state=open]:rotate-180">
                   {openItem === `item-${index + 1}` ? "-" : "+"}
                 </span>
               </Accordion.Trigger>
               <Accordion.Content className="text-sm overflow-hidden transition-all duration-300 ease-in-out data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down">
-                <div className="pt-2 pb-1 md:pr-3 text-gray-800">{item.answer}</div>
+                <div className="pt-2 pb-1 md:pr-3 text-gray-800">
+                  {item.answer}
+                </div>
               </Accordion.Content>
             </Accordion.Item>
           ))}
