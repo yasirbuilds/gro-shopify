@@ -49,7 +49,7 @@ const Header = () => {
           href={"#call-to-action"}
           className="px-5 py-2.5 rounded-lg bg-bigo hover:scale-105 duration-300 transition transform text-white"
         >
-          Get In Touch
+          Book Now!
         </Link>
       </div>
 

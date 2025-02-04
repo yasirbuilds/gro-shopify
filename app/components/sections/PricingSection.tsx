@@ -4,34 +4,35 @@ import { Check } from "lucide-react";
 import Image from "next/image";
 import { useMousePosition } from "@/app/Hooks/useMousePosition";
 import MaxWidthWrapper from "../MaxWidthWrapper";
+import Link from "next/link";
 
 const PricingData = [
-  {
-    imageIcon: "/Images/Data.png",
-    packageName: "Starter Plan",
-    description: "For small stores looking to scale.",
-    price: "$250",
-    details: [
-      "Lifetime warranty included.",
-      "Free updates forever.",
-      "No hidden fees.",
-      "Basic email support.",
-      "Access to core features only.",
-      "Perfect for up to 3 team members.",
-    ],
-  },
+  // {
+  //   imageIcon: "/Images/Data.png",
+  //   packageName: "Starter Plan",
+  //   description: "For small stores looking to scale.",
+  //   price: "$250",
+  //   details: [
+  //     "Lifetime warranty included.",
+  //     "Free updates forever.",
+  //     "No hidden fees.",
+  //     "Basic email support.",
+  //     "Access to core features only.",
+  //     "Perfect for up to 3 team members.",
+  //   ],
+  // },
   {
     imageIcon: "/Images/Data.png",
     packageName: "Growth Plan",
     description: "For growing merchants ready for high performance.",
-    price: "$500",
+    price: "$999",
     details: [
       "Lifetime warranty included.",
       "Free updates forever.",
-      "No hidden fees.",
-      "Priority email support.",
-      "Access to advanced analytics.",
-      "Ideal for teams of up to 10 members.",
+      "$49 per month subscription",
+      "Email support.",
+      "Option to choose from our pre-built themes.",
+      "Ideal for stores with low traffic and sales.",
       "Enhanced security features included.",
     ],
   },
@@ -39,15 +40,15 @@ const PricingData = [
     imageIcon: "/Images/Data.png",
     packageName: "Enterprise Plan",
     description: "Custom solutions for larger businesses.",
-    price: "$1000",
+    price: "Starting $5999",
     details: [
       "Lifetime warranty included.",
       "Free updates forever.",
       "No hidden fees.",
-      "Dedicated account manager.",
+      "Dedicated account manager and priority email support.",
       "Custom integrations available.",
       "24/7 premium support.",
-      "Scalable for unlimited team members.",
+      "Scalable for unlimited traffic and products.",
       "Exclusive access to enterprise-only features.",
     ],
   },
@@ -125,14 +126,6 @@ const PricingSection = () => {
           {PricingData.map((item, index) => (
             <ShinyPricingCard key={index} item={item} index={index} />
           ))}
-        </div>
-        <div className="flex flex-col md:flex-row items-center justify-center gap-5 mt-10">
-          <button className="px-5 md:px-0 py-2.5 md:w-48 w-52 rounded-md bg-bigo hover:scale-105 duration-300 transition transform">
-            Compare Plans
-          </button>
-          <button className="px-5 md:px-0 py-2.5 md:w-48 w-52 rounded-md border-[1px] border-purple-700 hover:scale-105 duration-300 transition transform">
-            Get a Custom Quote
-          </button>
         </div>
       </div>
     </MaxWidthWrapper>

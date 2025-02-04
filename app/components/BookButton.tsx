@@ -73,7 +73,7 @@ export default function BookButton() {
 
   return (
     <div className="w-fit fixed md:bottom-5 bottom-1 md:right-9 right-5 z-50">
-      <Link href="#call-to-action">
+      <Link href="#free-audit">
         <button
           className="group relative my-8 rounded-full bg-gradient-to-r from-blue-300/30 via-blue-500/30 to-purple-500/30 p-[2px] text-white transition-transform hover:scale-110 active:scale-105"
           onMouseEnter={() => setIsHovering(true)}
@@ -81,7 +81,7 @@ export default function BookButton() {
         >
           <div className="relative flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-blue-300 via-blue-500 to-purple-500 px-6 py-4 text-white">
             <CalendarMinus2 className="h-5 w-5" />
-            <span className="font-semibold">Book a Call</span>
+            <span className="font-semibold">Claim Free Audit!</span>
           </div>
           {!!particleState && (
             <Particles

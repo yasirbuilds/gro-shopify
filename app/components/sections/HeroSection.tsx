@@ -64,12 +64,20 @@ const HeroSection = () => {
                   ))}
                 </div>
               </Link>
+              <div className="hidden lg:block my-6">
+                <Link
+                  href={"#call-to-action"}
+                  className="px-5 py-2.5 rounded-lg bg-bigo hover:scale-105 duration-300 transition transform text-white"
+                >
+                  Book Call Now!
+                </Link>
+              </div>
               <div className="flex md:hidden items-center justify-center md:justify-start gap-5 -mb-20 pt-16">
                 <Link
                   href="#call-to-action"
                   className="px-2 py-2.5 w-56 rounded-md bg-bigo hover:scale-105 duration-300 transition transform flex items-center justify-center"
                 >
-                  Book a Call
+                  Get free A.I Audit
                 </Link>
               </div>
             </div>

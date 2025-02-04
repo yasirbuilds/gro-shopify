@@ -2,6 +2,7 @@
 import * as Accordion from "@radix-ui/react-accordion";
 import { useState } from "react";
 import MaxWidthWrapper from "../MaxWidthWrapper";
+import Link from "next/link";
 
 const FAQS = [
   {
@@ -34,6 +35,15 @@ const FAQS = [
     answer:
       "We handle all updates to ensure your store remains optimized and compatible.",
   },
+  {
+    id: 6,
+    question: "How do I know if Gro is credible?",
+    answer: (
+      <>
+        Gro is a product of Big O Soft LLC (<Link href='https://bigosoft.us/'>bigosoft.us</Link>). We have been building world class applications since more than 5 years. We are backed by a team of 40+ developers.
+      </>
+    )
+  }
 ];
 
 const FAQsSection = () => {
